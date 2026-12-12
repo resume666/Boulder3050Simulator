@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1BFBEE4130C5C54500FEF754 /* music.wav in Resources */ = {isa = PBXBuildFile; fileRef = 1BFBEE4030C5C54500FEF754 /* music.wav */; };
+		1BFBEE4330C5C74A00FEF754 /* Amazing_Grace_(vocalist_with_guitar)_-_Southern_Aire_-_United_States_Air_Force_Reserve_Band.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 1BFBEE4230C5C74A00FEF754 /* Amazing_Grace_(vocalist_with_guitar)_-_Southern_Aire_-_United_States_Air_Force_Reserve_Band.mp3 */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		1BFBEE2130C5C42900FEF754 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +32,8 @@
 		1BFBEE0A30C5C42700FEF754 /* Boulder3050Simulator.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Boulder3050Simulator.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1BFBEE2030C5C42900FEF754 /* Boulder3050SimulatorTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Boulder3050SimulatorTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		1BFBEE2A30C5C42900FEF754 /* Boulder3050SimulatorUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Boulder3050SimulatorUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1BFBEE4030C5C54500FEF754 /* music.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = music.wav; sourceTree = "<group>"; };
+		1BFBEE4230C5C74A00FEF754 /* Amazing_Grace_(vocalist_with_guitar)_-_Southern_Aire_-_United_States_Air_Force_Reserve_Band.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "Amazing_Grace_(vocalist_with_guitar)_-_Southern_Aire_-_United_States_Air_Force_Reserve_Band.mp3"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -88,6 +95,8 @@
 		1BFBEE0130C5C42600FEF754 = {
 			isa = PBXGroup;
 			children = (
+				1BFBEE4030C5C54500FEF754 /* music.wav */,
+				1BFBEE4230C5C74A00FEF754 /* Amazing_Grace_(vocalist_with_guitar)_-_Southern_Aire_-_United_States_Air_Force_Reserve_Band.mp3 */,
 				1BFBEE0C30C5C42700FEF754 /* Boulder3050Simulator */,
 				1BFBEE2330C5C42900FEF754 /* Boulder3050SimulatorTests */,
 				1BFBEE2D30C5C42900FEF754 /* Boulder3050SimulatorUITests */,
@@ -225,6 +234,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1BFBEE4130C5C54500FEF754 /* music.wav in Resources */,
+				1BFBEE4330C5C74A00FEF754 /* Amazing_Grace_(vocalist_with_guitar)_-_Southern_Aire_-_United_States_Air_Force_Reserve_Band.mp3 in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
